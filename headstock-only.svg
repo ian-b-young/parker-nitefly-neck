@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3.203707in" height="7.347423in" viewBox="0 0 230.667 529.014">
+  <defs>
+    <style>
+      .cls-1{fill:#000000;stroke:#222023;stroke-width:0.5;stroke-miterlimit:10}
+    </style>
+  </defs>
+  <title>headstock-only</title>
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:title>headstock-only</dc:title>
+        <dc:date>2026-12-20T01:18:12Z</dc:date>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M156.179 528.764 C156.179 528.764 155.77 493.263 151.766 483.395 C149.585 478.018 129.901 475.816 120.539 456.155 C96.752 406.201 182.009 145.444 228.487 24.266 C231.983 15.154 230.877 10.466 223.96 6.948 C219.684 4.773 199.677 0.419 187.433 0.419 C171.581 0.419 156.179 -2.351 144.393 14.55 C124.532 43.031 35.21 323.78 16.516 396.391 C-4.013 476.13 -6.301 482.364 16.516 493.124 C41.303 504.813 39.179 525.084 39.179 528.764 Z" class="cls-1"/>
+  </g>
+</svg>
